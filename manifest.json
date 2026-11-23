@@ -1,12 +1,12 @@
 {
   "source": "Beyblade Wiki (Fandom) — https://beyblade.fandom.com",
   "generated_by": "scripts/sync_parts.py",
-  "generated_at": "2026-11-16T19:20:41Z",
+  "generated_at": "2026-11-23T20:55:14Z",
   "stats": {
     "parts": 287,
     "images_planned": 286,
-    "downloaded": 22,
-    "unchanged": 264,
+    "downloaded": 0,
+    "unchanged": 286,
     "cdn_modified": 0,
     "failed": 0,
     "orphans": 1
@@ -384,8 +384,8 @@
       "width": 709,
       "height": 654,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "413d5b3011e6a16932945f940cf8f499c9e3415f"
+      "sha1_stored": "413d5b3011e6a16932945f940cf8f499c9e3415f",
+      "integrity": "exact"
     },
     {
       "line": "BX",
@@ -484,8 +484,8 @@
       "width": 722,
       "height": 673,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "fe21c1de0bd1e121f54d49eba2d2a73ea711355c"
+      "sha1_stored": "fe21c1de0bd1e121f54d49eba2d2a73ea711355c",
+      "integrity": "exact"
     },
     {
       "line": "BX",
@@ -2151,8 +2151,8 @@
       "width": 704,
       "height": 649,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "dd5d75b10b3a1d3a0f1f87eec48601995d35a1ed"
+      "sha1_stored": "dd5d75b10b3a1d3a0f1f87eec48601995d35a1ed",
+      "integrity": "exact"
     },
     {
       "line": "BX",
@@ -2401,8 +2401,8 @@
       "width": 699,
       "height": 632,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "3d5fc07beebd7a68dacd512c86fd21f0be9933a6"
+      "sha1_stored": "3d5fc07beebd7a68dacd512c86fd21f0be9933a6",
+      "integrity": "exact"
     },
     {
       "line": "BX",
@@ -2501,8 +2501,8 @@
       "width": 705,
       "height": 644,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "cceecb654bad92a2674fe3ce26a5989080d608b8"
+      "sha1_stored": "cceecb654bad92a2674fe3ce26a5989080d608b8",
+      "integrity": "exact"
     },
     {
       "line": "BX",
@@ -2926,8 +2926,8 @@
       "width": 372,
       "height": 583,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "163644bf600be0c173db40bedf9355e79a1cd386"
+      "sha1_stored": "163644bf600be0c173db40bedf9355e79a1cd386",
+      "integrity": "exact"
     },
     {
       "line": "BX",
@@ -3426,8 +3426,8 @@
       "width": 690,
       "height": 666,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "e5d5d2f4af0122a9e35e58cf6721df12b330f67e"
+      "sha1_stored": "e5d5d2f4af0122a9e35e58cf6721df12b330f67e",
+      "integrity": "exact"
     },
     {
       "line": "UX",
@@ -3551,8 +3551,8 @@
       "width": 727,
       "height": 691,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "449b418e01192aa2c0cb731dc93c46d00b2f13a7"
+      "sha1_stored": "449b418e01192aa2c0cb731dc93c46d00b2f13a7",
+      "integrity": "exact"
     },
     {
       "line": "UX",
@@ -4076,8 +4076,8 @@
       "width": 708,
       "height": 644,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "3a19e895ae451b970cfa78749320500ccc5ff271"
+      "sha1_stored": "3a19e895ae451b970cfa78749320500ccc5ff271",
+      "integrity": "exact"
     },
     {
       "line": "UX",
@@ -4551,8 +4551,8 @@
       "width": 371,
       "height": 575,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "d9a68d8fdd3497be5247a41da6b4584ed9fbae57"
+      "sha1_stored": "d9a68d8fdd3497be5247a41da6b4584ed9fbae57",
+      "integrity": "exact"
     },
     {
       "line": "UX",
@@ -4676,8 +4676,8 @@
       "width": 356,
       "height": 355,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "d4c9a3051ccbd4e27c5921c639ac8d54a9ff8713"
+      "sha1_stored": "d4c9a3051ccbd4e27c5921c639ac8d54a9ff8713",
+      "integrity": "exact"
     },
     {
       "line": "CX",
@@ -4826,8 +4826,8 @@
       "width": 354,
       "height": 353,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "0f17f615b924133fbd7272802b526d2e065a9ea1"
+      "sha1_stored": "0f17f615b924133fbd7272802b526d2e065a9ea1",
+      "integrity": "exact"
     },
     {
       "line": "CX",
@@ -5026,8 +5026,8 @@
       "width": 361,
       "height": 359,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "9361861afe3f0d522ae7ebce8978b2e792197531"
+      "sha1_stored": "9361861afe3f0d522ae7ebce8978b2e792197531",
+      "integrity": "exact"
     },
     {
       "line": "CX",
@@ -5797,8 +5797,8 @@
       "width": 704,
       "height": 700,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "d34c01895e43b203853c5195f52443cc3853f3cf"
+      "sha1_stored": "d34c01895e43b203853c5195f52443cc3853f3cf",
+      "integrity": "exact"
     },
     {
       "line": "CX",
@@ -5847,8 +5847,8 @@
       "width": 712,
       "height": 734,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "da361c2eb171f8343b663c03e1d2a5acc17dcae1"
+      "sha1_stored": "da361c2eb171f8343b663c03e1d2a5acc17dcae1",
+      "integrity": "exact"
     },
     {
       "line": "CX",
@@ -5972,8 +5972,8 @@
       "width": 713,
       "height": 726,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "6d2418392f51c8208b06a70141ca864de21b11bb"
+      "sha1_stored": "6d2418392f51c8208b06a70141ca864de21b11bb",
+      "integrity": "exact"
     },
     {
       "line": "CX",
@@ -6172,8 +6172,8 @@
       "width": 697,
       "height": 692,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "fac08d114667e47b593719b539674ee07a30c2a3"
+      "sha1_stored": "fac08d114667e47b593719b539674ee07a30c2a3",
+      "integrity": "exact"
     },
     {
       "line": "CX",
@@ -6397,8 +6397,8 @@
       "width": 713,
       "height": 710,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "598eb6ad53dd81e5808c656b43e585e98a7b45b1"
+      "sha1_stored": "598eb6ad53dd81e5808c656b43e585e98a7b45b1",
+      "integrity": "exact"
     },
     {
       "line": "CX",
@@ -6622,8 +6622,8 @@
       "width": 712,
       "height": 712,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "660e99b9bf1b49fe110072a1ff6dc3c9fce4bb07"
+      "sha1_stored": "660e99b9bf1b49fe110072a1ff6dc3c9fce4bb07",
+      "integrity": "exact"
     },
     {
       "line": "CX",
@@ -6872,8 +6872,8 @@
       "width": 348,
       "height": 572,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "f3646068392da6a9dc1a503c82670bc34a8daeb0"
+      "sha1_stored": "f3646068392da6a9dc1a503c82670bc34a8daeb0",
+      "integrity": "exact"
     },
     {
       "line": "CX",
@@ -7097,8 +7097,8 @@
       "width": 374,
       "height": 610,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "b4bf161b57f5d841d43176b2655e8ad8528dab44"
+      "sha1_stored": "b4bf161b57f5d841d43176b2655e8ad8528dab44",
+      "integrity": "exact"
     },
     {
       "line": "CX",
@@ -7222,8 +7222,8 @@
       "width": 960,
       "height": 798,
       "status": "ok",
-      "integrity": "exact",
-      "sha1_stored": "1650f178f0f487885f8ee7d596dc416216273cf6"
+      "sha1_stored": "1650f178f0f487885f8ee7d596dc416216273cf6",
+      "integrity": "exact"
     }
   ]
 }
